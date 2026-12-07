@@ -1,0 +1,7 @@
+# Obergrenzen = getestete Major-Versionen. Neue Majors erst nach einem Testlauf freigeben.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+openai>=1.50,<4
+numpy>=1.26,<3
+python-multipart>=0.0.9
+anthropic>=0.40,<2
